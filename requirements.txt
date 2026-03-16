@@ -1,0 +1,48 @@
+# ===============================
+# Web Framework (Latest)
+# ===============================
+fastapi==0.115.6
+uvicorn[standard]==0.30.6
+
+# ===============================
+# Data Validation (Pydantic v1)
+# ===============================
+pydantic==2.9.2
+pydantic-settings==2.6.0
+
+# ===============================
+# ORM & Database (SQLAlchemy 2.x)
+# ===============================
+sqlalchemy==2.0.35
+pymysql==1.1.1  # MySQL驱动
+cryptography==42.0.8
+
+# ===============================
+# LangChain (New Modular System)
+# ===============================
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-core==0.3.18
+langchain-openai==0.2.8
+
+# ===============================
+# Embedding / Math (RAG ready)
+# ===============================
+numpy==1.26.4
+
+# ===============================
+# Utilities
+# ===============================
+python-dotenv==1.0.1
+python-multipart==0.0.20
+python-jose==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==3.2.2
+redis==5.0.8
+email-validator==2.2.0
+
+# ===============================
+# OCR
+# ===============================
+paddleocr==2.7.3
+paddlepaddle==2.6.2
